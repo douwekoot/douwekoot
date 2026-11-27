@@ -10,7 +10,7 @@ I'm a Dutch tech enthusiast studying system engineering, as well as indulging in
 ## Skills
 
 - **Networking**
-- **Systems:** Windows (desktop and Server), Linux (Fedora, Nobara, Debian), OpenMediaVault
+- **Systems:** Windows (desktop and Server), Linux (Fedora, Nobara, Debian, OpenMediaVault)
 - **Scripting:** Bash, PowerShell, Python, Source engine CFGs
 - **Development:** JavaScript, HTML/CSS, Python, Go
 
